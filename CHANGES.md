@@ -4,6 +4,10 @@ moodle-block_people
 Changes
 -------
 
+### Unreleased
+
+* 2027-01-01 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v4.5-r4
 
 * 2026-11-15 - Improvement: Escape the user full names in the block output.
